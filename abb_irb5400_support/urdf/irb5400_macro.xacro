@@ -2,7 +2,7 @@
 <robot xmlns:xacro="http://ros.org/wiki/xacro">
 <xacro:include filename="$(find abb_resources)/urdf/common_materials.xacro"/>
 
-<xacro:macro name="abb_irb5400" params="prefix">
+<xacro:macro name="abb_irb5400_robot" params="prefix">
     <!-- link list -->
     <link name="${prefix}base_link">
         <visual>
